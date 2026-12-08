@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "4c91cfd63e638fc4",
+    "relpath": "! Transition/Fast transition to black - levels effect === Goody's Lightning (ps 2-0) --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "48700134220c6d5d",
+    "relpath": "! Transition/Slow transition to black - gas effect + zoom in + orange filter === Tripgnosis - FlameOrb --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "80792a704cc448c9",
+    "relpath": "! Transition/Slow transition to black - gas effect + zoom in === Tripgnosis - FlameOrb --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "79d65d576ac5475e",
+    "relpath": "! Transition/Slow transition to black - gas effect + zoom out === amandio c - magnetosphere --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "63a3b3dbd7828ad9",
+    "relpath": "Dancer/Blobby Mirror/LuxXx - Beat Machina III.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "3198798fea6c2daa",
+    "relpath": "Dancer/Blobby Mirror/martin - purple pulsator - mom - ns2w nz.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "9aaab967b2489fc6",
+    "relpath": "Dancer/Blobby Mirror/martin - purple pulsator - mom - ns2w.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "4fe586269f7fd38c",
+    "relpath": "Dancer/Blobby Mirror/suksma - ShadowHarlequin - mashup - Neon Starscape - butchered hogs with venom spread.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "5361ca05864ab68b",
+    "relpath": "Dancer/Blobby Mirror/suksma - deconstrue orbaet.milk",
+    "reason": "black"
+  },
+  {
+    "id": "f1cfdd498d9434ee",
+    "relpath": "Dancer/Blobby/suksma - dicked.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "28291556dd7d59bf",
+    "relpath": "Dancer/Blobby/suksma - trapped in fecality.milk",
+    "reason": "black"
+  },
+  {
+    "id": "38c626c3a03f204c",
+    "relpath": "Dancer/Comet Mirror/EoS_Phat_PeterP_Sentinel_Aware_6 EoS edit C.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "a5262c8af0ca4192",
+    "relpath": "Dancer/Comet Mirror/EoS_Phat_PeterP_Sentinel_Aware_6 EoS edit C_b.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "b9f8f83ff70532c6",
+    "relpath": "Dancer/Comet/EoS_Phat_PeterP_Sentinel_Aware_6 EoS edit slice into your beautiful love.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "42eeae766ead757b",
+    "relpath": "Dancer/Glowsticks Mirror/EoS + Redi Jedi - frequency analysis + glowsticks -  glow - o - scope female (Milkdrop beta ver).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "8c7236d6b6ef9125",
+    "relpath": "Dancer/Glowsticks Mirror/EoS + Redi Jedi - frequency analysis + glowsticks -  glow - o - scope male (Milkdrop beta ver).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "c4fc4e8113297df1",
+    "relpath": "Dancer/Glowsticks Mirror/EoS + Redi Jedi - frequency analysis + glowsticks -  glow - o - scope pat (Milkdrop beta ver).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "833d2903dea42946",
+    "relpath": "Dancer/Glowsticks Mirror/EoS + Redi Jedi - frequency analysis + glowsticks - demon's dream (Milkdrop beta ver).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "d12599cfec2158c4",
+    "relpath": "Dancer/Glowsticks Mirror/EoS + Redi Jedi - frequency analysis + glowsticks - long armed raver (Milkdrop beta ver).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "2633edcaf9c16077",
+    "relpath": "Dancer/Nexus Mirror/suksma - society caves in.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "0a53eaaa0fbb4ece",
+    "relpath": "Dancer/Shapes/Milk Artist At our Best - FED - SlowFast Ft AdamFX n Martin - HD CosmoFX Also Ft Mstress n Armandio  - Thought About YouFX.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "a04a89cdb1b84e64",
+    "relpath": "Dancer/Tree Branch/martin + stahlregen - martin in da mash 12b.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "b0b8be94f75df154",
+    "relpath": "Dancer/Whirl/Liquid Glowsticks - ATwisted Pre Set Mix By AdamFX 2 martin - disco mix Ft Hexocollie 27.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "21593b221fc48ba8",
+    "relpath": "Dancer/Wire/EoS - more waveforms 7_phat_edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "515d0ea550bc4daa",
+    "relpath": "Drawing/Explosions/fed - glowing 5 - fingers rmx nz+ phathrehood es terror.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "be012ba2cb28eff5",
+    "relpath": "Drawing/Explosions/my dismal dream i live and breath i realize i cannot leave.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "7b001ec1b6935a43",
+    "relpath": "Fractal/Core Mirror/LuxXx - Burnwheel I.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "51b3e1772df34ca3",
+    "relpath": "Fractal/Core Tunnel/A Tribute to Martin - bombyx mori - Ft Flexi - AdamFX - StahlRegen - Hd In Milk Ailen FX P.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "2c29e1f69d8c1ae4",
+    "relpath": "Fractal/Core/Benjam & Zylot - Dust on the Lens (Light of the Ancient Ones mix).milk",
+    "reason": "black"
+  },
+  {
+    "id": "afd1af4e3181a7cd",
+    "relpath": "Fractal/Core/Benjam - Dust on the Lens.milk",
+    "reason": "black"
+  },
+  {
+    "id": "d24c718b1d75dbb5",
+    "relpath": "Fractal/Core/Benjam - Fractal Timepiece.milk",
+    "reason": "black"
+  },
+  {
+    "id": "cb172564e1494f40",
+    "relpath": "Fractal/Core/LuxXx - Fuck ur Fractal Muscles II.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "0ffa37451a6a1b36",
+    "relpath": "Fractal/Core/suksma - 'mom, what's happening to my root beer float', 'son, god is showing herself --- Isosceles edit2.milk",
+    "reason": "black"
+  },
+  {
+    "id": "22aed939fe9d9085",
+    "relpath": "Fractal/Lattice/Rozzor & Neuro - Starover (Semicolon Mix).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "c8633009cf28331a",
+    "relpath": "Fractal/Lattice/va ultramix - 290_3.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "dce2a99d41b93934",
+    "relpath": "Fractal/Lattice/va ultramix2 - 532_2.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "f68ce4b7ec506efd",
+    "relpath": "Fractal/Lattice/va ultramix2 - 533_1.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "f74a7389e477edce",
+    "relpath": "Fractal/Lattice/va ultramix2 - 534.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "da0232414939e781",
+    "relpath": "Fractal/Loops/martin - purple pulsator nz+.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "34ddc28b974d22f2",
+    "relpath": "Fractal/Loops/martin - purple pulsator.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "7f82528eb2cf8c7f",
+    "relpath": "Fractal/Nested Circle/AdamFX Enterz Tha Mash With Martin + stahlregen - AdamFX - In Tha Mash Effectz .milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "c924f792b0a6f50a",
+    "relpath": "Fractal/Nested Circle/AdamFX Enterz Tha Mash With Martin + stahlregen - AdamFX - In Tha Mash Effectz A.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "c49a40c310426a04",
+    "relpath": "Fractal/Nested Circle/AdamFX Enterz Tha Mash With Martin + stahlregen - AdamFX - In Tha Mash Effectz B.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "d1d0661b84fdb94a",
+    "relpath": "Fractal/Nested Circle/EoS+Phat - I_v2 monks brain leach_v4.milk",
+    "reason": "black"
+  },
+  {
+    "id": "c90925bbaea5f8fc",
+    "relpath": "Fractal/Nested Circle/EoS+Phat - I_v2 sides.milk",
+    "reason": "black"
+  },
+  {
+    "id": "11742ce4900cdcb0",
+    "relpath": "Fractal/Nested Circle/Halfbreak - EFFECTAMT 4PORT (Seizure Techno).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "ff0da0e6c96f40c7",
+    "relpath": "Fractal/Nested Circle/martin + stahlregen - martin in da mash 13.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "9df1c1eed822a795",
+    "relpath": "Fractal/Nested Dancer/ORB - Toy Snakes Starry Night.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "20988b53c17ae4e9",
+    "relpath": "Fractal/Nested Spiral Multiple/EoS+Phat - I_v2 gradients rot.milk",
+    "reason": "black"
+  },
+  {
+    "id": "63e7db0d93366bea",
+    "relpath": "Fractal/Nested Spiral Multiple/EoS+Phat - I_v2 gradients.milk",
+    "reason": "black"
+  },
+  {
+    "id": "389b2fc58ed47834",
+    "relpath": "Fractal/Nested Spiral/fiShbRaiN - cthulhus asshole.milk",
+    "reason": "black"
+  },
+  {
+    "id": "2789ff828e72dccc",
+    "relpath": "Fractal/Nested Spiral/more breedre presets.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "aff485aa584bd04e",
+    "relpath": "Fractal/Nested Spiral/shifter - dark tides bdrv mix 2.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "dcc3c6beb01e3498",
+    "relpath": "Fractal/Nested Square/Goody's Datura Bloom.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "e481612d65eee1a9",
+    "relpath": "Fractal/Nested Square/Hexcollie - Ultra daze.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "574ae53b127a27a0",
+    "relpath": "Fractal/Nested Square/Idiot24-7-mindbender7(superbendmix1).milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "48aea8d0d0648484",
+    "relpath": "Fractal/Nested Square/TonyMilkdrop - Angels Of Glory [Flexi - making a case for well-being + techstyle] --- Isosceles edit.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "8a28a061b80d355b",
+    "relpath": "Fractal/Pointy/Bdrv Aderrasi - Chromatic Voyage bdrv etAL.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "071bf9a46aea0c3e",
+    "relpath": "Fractal/Pointy/LuxXx - All That I Am.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "dff93654500c7c6c",
+    "relpath": "Fractal/Pointy/Zylot & Idiot24-7 - Unknown Power Source.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "dda6e70440b2377f",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 110 satanic teleprompter 05].milk",
+    "reason": "black"
+  },
+  {
+    "id": "8efc46f0a01889fa",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 110 so call the police;].milk",
+    "reason": "black"
+  },
+  {
+    "id": "51dd457b413d1d88",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter 01].milk",
+    "reason": "black"
+  },
+  {
+    "id": "0b80e2aa522994b9",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter 02].milk",
+    "reason": "black"
+  },
+  {
+    "id": "155dd69e5488c4cd",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter 03].milk",
+    "reason": "black"
+  },
+  {
+    "id": "b8c655ed4b8b0877",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter 04].milk",
+    "reason": "black"
+  },
+  {
+    "id": "4e1f10f468af690c",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter 05].milk",
+    "reason": "black"
+  },
+  {
+    "id": "4d287f104d7566dc",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter ON].milk",
+    "reason": "black"
+  },
+  {
+    "id": "dd0a7edd5f6c16c9",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90 satanic teleprompter].milk",
+    "reason": "black"
+  },
+  {
+    "id": "a14e3953e9b4605e",
+    "relpath": "Fractal/Sierpinski/Flexi - disruptor [wolfram's rule 90].milk",
+    "reason": "black"
+  },
+  {
+    "id": "1fb72dfdc5501d69",
+    "relpath": "Fractal/Trees/PieturP - stripes-hippiestyle.milk",
+    "reason": "black"
+  },
+  {
+    "id": "7f0e37eeb9935b6e",
+    "relpath": "Fractal/Trees/PieturP - stripes-tvstyle.milk",
+    "reason": "black"
+  },
+  {
+    "id": "63bd28cab2bc03eb",
+    "relpath": "Geometric/Honeycomb/evolve the insect into lard nz.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "c565832031356579",
+    "relpath": "Geometric/Sphere Wild/AdamFX Enterz Tha Mash With Martin + stahlregen - AdamFX - In Tha Mash Effectz nz splatter bare.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "c70b4ebf1c51521b",
+    "relpath": "Geometric/Squares Glass/goody - woven beads.milk",
+    "reason": "black"
+  },
+  {
+    "id": "521dae1569aeb9bb",
+    "relpath": "Geometric/Stripes Dance/martin - beamer code 22h - lines - rhythmic and fast.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "2cb7c8160fc6a0c9",
+    "relpath": "Geometric/Stripes/An AdamFX Mashup 2 martin - Geiss - Psychotic Roulette (AdamFXMashed)2.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "69d45d5abcf05900",
+    "relpath": "Geometric/Stripes/PieturP - stripes-goingFastMix.milk",
+    "reason": "black"
+  },
+  {
+    "id": "45092c152f4f30e3",
+    "relpath": "Geometric/Stripes/PieturP - stripes-goingSlowMix.milk",
+    "reason": "black"
+  },
+  {
+    "id": "72f027f272c79f71",
+    "relpath": "Geometric/Symbols/amandio c - codex 4 - cabasal dandelioness nz+wp2.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "ceceb6078146d382",
+    "relpath": "Geometric/Symbols/amandio c - codex 4 - cabasal dandelioness nz+wp3.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "5b6fe55a3e22f78c",
+    "relpath": "Geometric/Symbols/amandio c - codex 4 - plot wag nz+ necrophors gadget lard.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "e85dd33bee304eb1",
+    "relpath": "Geometric/Wire Spiral Flower/Stahlregen - funky Blur (lotus mix) the genius in me lies right at the heart of the flacc nz+.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "6315e0e84678d8a1",
+    "relpath": "Geometric/Wire Spiral Flower/Stahlregen - funky Blur (lotus mix) the genius in me lies right at the heart of the flacc.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "3ecb1be48f7401f1",
+    "relpath": "Geometric/Wire Trace Mirror/martin + stahlregen - martin in da mash 12a.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "741a9d215c89a14d",
+    "relpath": "Geometric/Wire Trace/161.milk",
+    "reason": "load_failed"
+  },
+  {
+    "id": "0b104b8da6890c25",
+    "relpath": "Hypnotic/Illusion/amandio c, flexi, martin - Op illusions - chess1.milk",
+    "reason": "black"
+  },
+  {
+    "id": "c2208d3b2a23b314",
+    "relpath": "Hypnotic/Illusion/amandio c, flexi, martin - Op illusions - curved3.milk",
+    "reason": "black"
+  },
+  {
+    "id": "3ec50463966e109c",
+    "relpath": "Hypnotic/Polar Mirror/shadowharlequin + flexi - lovely shiney squares [originally bipolar].milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "64ffd91ceb9b233d",
+    "relpath": "Hypnotic/Polar Static/TonyMilkdrop - Angels Of Glory [Flexi - don't play with those kids + multiverse] --- Isosceles edit.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "7604d434bf759aa5",
+    "relpath": "Particles/Orbit/sone' ovaembiasche' instantaneousle' cliche' novelte' nz chronicles.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 3 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "05faa80c60a2e460",
+    "relpath": "Particles/Points Fast/suksma - actually i didn't eat last night.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "a6a7bac93ab8ce84",
+    "relpath": "Particles/Points Fast/suksma - barnacle coated hemoclubbin'.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "48bd7585fffa56b9",
+    "relpath": "Particles/Points Fast/suksma - flukerication machinist.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "f57b065d4a71842e",
+    "relpath": "Particles/Points Fast/suksma - piquant malevolence jubilistically hammered into constructive hell.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "b162f5b01f583ff1",
+    "relpath": "Particles/Points/shifter - rapid birth.milk",
+    "reason": "black"
+  },
+  {
+    "id": "718790e0df48477f",
+    "relpath": "Reaction/Automata/if it's good enough for me to save, it's dead enough for you to re-m flx roams always do things to death for novel pain.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "85628ededef61356",
+    "relpath": "Reaction/Automata/if it's good enough for me to save, it's dead enough for you to re-m flx roams jissom devilse.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "55e960fb42ebce97",
+    "relpath": "Reaction/Automata/suksma - Hexcollie - Julian Carnival - shimmy dumb grid dogmaklyasm nz+5.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "61f0c275451e89f0",
+    "relpath": "Reaction/Automata/suksma - Hexcollie - Julian Carnival - shimmy dumb grid dogmaklyasm nz+6.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "c2ee84f83a50e54d",
+    "relpath": "Reaction/Automata/xtramartin (242).milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "776035ce8a870624",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit1.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "66968528e79326b1",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit2a erase edges.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "c2f8be18f0cf62f0",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit2b erase edges more warp.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "8d78606dbcfd00d5",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit3a sparse.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "20f0db1620b5c926",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit3b sparse.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "dfb5c45a28bcdae3",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit3c sparse.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "d5a3e416950b218d",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit3d sparse.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "1d7ca69a1d27cef7",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit3e sparse.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "75397b5f44773a6e",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit4a enhance.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "809f294c8c25cba0",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit4b enhance warp.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "499297d94269b10f",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5a minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "27c8cba8f2b5cdcd",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5b minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "69f3a554ebdbf298",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5c minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "419ce83552c5f678",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5d minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "d9ff6e00d84dc3cd",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5e minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "1c18c2114b41eeda",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5f minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "1748f8e7944e13ec",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit5g minimal.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "5299e600d2bb14d1",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit6a warp invert.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "3053801c3153316c",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit6b warp invert.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "17aa8f1de09a366b",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit6c warp invert.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "5d3c4e2e89f2ad97",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit6d warp invert.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "5022d6e6b91eac85",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2 --- Isosceles edit6e warp invert.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "6192007fef0af44f",
+    "relpath": "Reaction/Contagion/Flexi - emergencey 2.milk",
+    "reason": "uniform",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "b403a79c15ff3fb4",
+    "relpath": "Reaction/Contagion/Flexi - emergencey.milk",
+    "reason": "uniform",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "3b4e49bdb04c2ea3",
+    "relpath": "Reaction/Crystalize/suksma - Geiss - Bas Relief - mash0000 - restructure society one sheep at a time --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "70bcaa3cf40692d8",
+    "relpath": "Reaction/Dunes/shifter + flexi - liquid circuitry from the fractalism hive nz+ --- Isosceles edit2.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "e7c190f41d414ec6",
+    "relpath": "Reaction/Feedback/AdamFX Enterz Tha Mash With Martin + stahlregen - AdamFX - In Tha Mash Effectz nz splatter.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "1b228cff481dcbf3",
+    "relpath": "Reaction/Feedback/Flexi - shader circus [02 yep, there we go].milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "c5ab7a107ec9fa97",
+    "relpath": "Reaction/Feedback/Flexi - shader circus [03 oh no, it's running all away].milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "9a8ec66619b5c79e",
+    "relpath": "Reaction/Feedback/Flexi - shadow dynamics 06.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "65035bb783120530",
+    "relpath": "Reaction/Feedback/Flexi - splatter effects 01 original pirate material.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "bae6dfd76061ce47",
+    "relpath": "Reaction/Feedback/Flexi - splatter effects 04 weaving error factories.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "18b6f55222e2c1c0",
+    "relpath": "Reaction/Feedback/fed - strippy slow.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "da324d63eac7a75b",
+    "relpath": "Reaction/Feedback/shifter - swarm.milk",
+    "reason": "black"
+  },
+  {
+    "id": "bcb973f069088d15",
+    "relpath": "Reaction/Feedback/stbenge - dripping_piles_B.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "618967154ee765a4",
+    "relpath": "Reaction/Growth/suksma - bristle slime monster friend shf nz+ dea fucks you.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "b46082148264603c",
+    "relpath": "Reaction/Liquid Blobby/pheremones is spelled pheromones asshole.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "d094e9b09197807f",
+    "relpath": "Reaction/Liquid Blobby/suksma - a-critical masslessness.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "7c02176570c5716a",
+    "relpath": "Reaction/Liquid Blobby/suksma - nontillion horrors.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "7b04988e5d8caed1",
+    "relpath": "Reaction/Liquid Blobby/there is gum stuck to my hate.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "2341992707c2c1cf",
+    "relpath": "Reaction/Liquid Closeup/Che - Geology (2).milk",
+    "reason": "black"
+  },
+  {
+    "id": "25aa8e2c95e9885f",
+    "relpath": "Reaction/Liquid Ripples/EVET + martin - Vevix Frost Swirly.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "7bf60a29ab3b568d",
+    "relpath": "Reaction/Liquid Ripples/EVET + martin - Vevix Frost.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "9ac789c9394aa4ad",
+    "relpath": "Reaction/Liquid Ripples/Flexi - evolution 6 b.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "f25f5f046c2a4aa3",
+    "relpath": "Reaction/Liquid Ripples/Flexi - evolution 6 c.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "b1c419878bad9258",
+    "relpath": "Reaction/Liquid Ripples/Flexi - evolution 6.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "7ddbae7a01467285",
+    "relpath": "Reaction/Liquid Ripples/LuxXx - electric cell park a.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "0191e87041c72a7e",
+    "relpath": "Reaction/Liquid Ripples/LuxXx - electric cell park b nz+.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "7b0a81f9d017d1b4",
+    "relpath": "Reaction/Liquid Ripples/LuxXx - electric cell park b.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "0bdfd22690d231f8",
+    "relpath": "Reaction/Liquid Ripples/Rovastar + Che - Asylum Animations seo a2313312314.milk",
+    "reason": "black"
+  },
+  {
+    "id": "3daf8efda0e2d01d",
+    "relpath": "Reaction/Liquid Ripples/Telek EMPR - Scanner - Trust me I've got a Melways --- Isosceles edit1.milk",
+    "reason": "black"
+  },
+  {
+    "id": "32545b05d3cd7dfb",
+    "relpath": "Reaction/Liquid Ripples/TonyMilkdrop - This Is A Painting [Flexi - bring me scale + techstyle] --- Isosceles edit.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "faca772cdbc832a2",
+    "relpath": "Reaction/Liquid Ripples/Tripgnosis - Psychotropic overload 2 --- Isosceles edit.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "ba8e62bb05c98014",
+    "relpath": "Reaction/Liquid Ripples/Zylot - The Sound plays the Sights.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "522142cb54277d47",
+    "relpath": "Reaction/Liquid Ripples/post asymboliq neo-retro dadaist miche-lob.milk",
+    "reason": "black"
+  },
+  {
+    "id": "18229affd4da8331",
+    "relpath": "Reaction/Liquid Ripples/suksma - barium titanate --- Isosceles edit11.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "613ced7c3648c3b2",
+    "relpath": "Reaction/Liquid Ripples/suksma - psycklique massage paetrol ar --- Isosceles edit1.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "8f7a20f56f5c6bab",
+    "relpath": "Reaction/Liquid Ripples/various artists - 1200774354132.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "bdda4e3e1c052801",
+    "relpath": "Reaction/Liquid Simmering/sonar cow.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "d76013137ca85ede",
+    "relpath": "Reaction/Liquid Windy/Geiss - Cosmic Dust 2 - static noise sth nz+.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "fc394ed6132a1185",
+    "relpath": "Reaction/Liquid Windy/all death angel watch Erd 3y3 mBetraeqx.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "f14707d4aced5302",
+    "relpath": "Reaction/Maze/shell robot - argon --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "bf76c7dab64f0cf3",
+    "relpath": "Reaction/Maze/shell robot --- Isosceles edit.milk",
+    "reason": "black"
+  },
+  {
+    "id": "3099eb36d3b964b7",
+    "relpath": "Reaction/Mountains/Cope - The Cloud.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "0573268616a02357",
+    "relpath": "Reaction/Mountains/MilkArtist Geiss n AdamFX Remake 2 cope - the drain to heaven (in the Center of the Earth) MartinFXInfusion.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "e313fe25a6b085c4",
+    "relpath": "Reaction/Mountains/cope - the drain to heaven --- Isosceles edit.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "202a572e634846cd",
+    "relpath": "Sparkle/Explosions/2009 4th of July with AdamFX n Martin - into the fireworks E.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "a30f0194b28ada7d",
+    "relpath": "Sparkle/Explosions/LuxXx - Brain Grind i.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "aa8fc8501c6756b4",
+    "relpath": "Sparkle/Explosions/cpe domains flacc - vs cpe nz.milk",
+    "reason": "black",
+    "warnings": [
+      "(99) : Undeclared identifier 'all'"
+    ]
+  },
+  {
+    "id": "3cc3540e45feaee9",
+    "relpath": "Sparkle/Explosions/fleekus flokus - violent and insane homicidal air molecules - beat code experiment nz+.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "a1e00e8475abf564",
+    "relpath": "Sparkle/Explosions/fleekus flokus - violent and insane homicidal air molecules - beat code experiment roam.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "d24b420a74df7b67",
+    "relpath": "Sparkle/Explosions/fleekus flokus - violent and insane homicidal air molecules - beat code experiment.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "8140178c7b77c439",
+    "relpath": "Sparkle/Explosions/fleekus flokus - violent and insane homicidal air molecules - beat code experiment2.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "33af9864096fbc4f",
+    "relpath": "Sparkle/Explosions/suksma - dotes hostile undertake - bbs modicum atreatise on personal loss2 - fed,shf shaders2 - 1-ret nz.milk",
+    "reason": "white"
+  },
+  {
+    "id": "44b4e774147f86f7",
+    "relpath": "Sparkle/Explosions/suksma - dotes hostile undertake - conditional interpretations vs local interpretations - flacc phlegm.milk",
+    "reason": "black"
+  },
+  {
+    "id": "48d6857a90c2682c",
+    "relpath": "Sparkle/Explosions/suksma - dotes hostile undertake - conditional interpretations vs local interpretations - flacc phlegm2 roam nz+ added biohazmath.milk",
+    "reason": "black"
+  },
+  {
+    "id": "c20504dd6bf74e7d",
+    "relpath": "Sparkle/Explosions/suksma - dotes hostile undertake - conditional interpretations vs local interpretations - flacc phlegm2 roam.milk",
+    "reason": "black"
+  },
+  {
+    "id": "a37cbbd1c1c9debe",
+    "relpath": "Sparkle/Explosions/undulant safe preyre --- Isosceles edit.milk",
+    "reason": "white"
+  },
+  {
+    "id": "ae0ea87ecc0198cd",
+    "relpath": "Sparkle/Glimmer Mirror/430.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "948f271d30420822",
+    "relpath": "Sparkle/Glimmer Mirror/Adam Eatit Mashup FX 2 martin - disco mix + Lodus + Geiss + Fruits Machine .milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "132b7ce4c7072286",
+    "relpath": "Sparkle/Glimmer Mirror/Did It Again-  Stahlregen & Aderrasi + EoS + Geiss + Unchained + Zylot - Slowflowers Ft Martin (AdamFXRemix)4.milk",
+    "reason": "white",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "6b1d8768cd499112",
+    "relpath": "Sparkle/Glimmer Mirror/EoS - sectorLoc B_phat_ugly remix 01 EoS7p nz+ crab lardvae.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "76711054d513d6ac",
+    "relpath": "Sparkle/Glimmer Mirror/Starz in MilkHDFX - Stahlregen & Aderrasi + EoS + Geiss + Unchained + Zylot + Flexi + Martin + AdamFX A.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "8732bf1ed0d21beb",
+    "relpath": "Sparkle/Mass Circles/suksma - dotes hostile undertake - conditional interpretations vs local interpretations.milk",
+    "reason": "black"
+  },
+  {
+    "id": "91cb0505b7dd3274",
+    "relpath": "Sparkle/Mass Squares/LuxXx - A Sober Life (wasted).milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "71df55e88f227a56",
+    "relpath": "Supernova/Burst/PieturP - sunflare.milk",
+    "reason": "black"
+  },
+  {
+    "id": "130e8dac87aa5edd",
+    "relpath": "Supernova/Burst/PieturP - sunflare2.milk",
+    "reason": "black"
+  },
+  {
+    "id": "1f9c872161ee8979",
+    "relpath": "Supernova/Burst/Rarian Rakista - On the Water.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "cf2eb3df6c801876",
+    "relpath": "Supernova/Gas/$$$ Royal - Mashup (28).milk",
+    "reason": "black"
+  },
+  {
+    "id": "198038bcfc9771d1",
+    "relpath": "Supernova/Orbits/Syst3mFailur - satanic ring V2 nz+ --- Isosceles edit1.milk",
+    "reason": "white"
+  },
+  {
+    "id": "9d868f8539399299",
+    "relpath": "Supernova/Orbits/Syst3mFailur - satanic ring V2.milk",
+    "reason": "white"
+  },
+  {
+    "id": "17c6b3e90fd4a2f3",
+    "relpath": "Supernova/Orbits/Syst3mFailur - satanic ring.milk",
+    "reason": "white"
+  },
+  {
+    "id": "0e5264bda2af2d3a",
+    "relpath": "Supernova/Radiate/BrainStain-re entry.milk",
+    "reason": "black"
+  },
+  {
+    "id": "03668e37649b16cc",
+    "relpath": "Supernova/Radiate/BrainStain-sunrays.milk",
+    "reason": "black"
+  },
+  {
+    "id": "b4db2921def99c12",
+    "relpath": "Supernova/Radiate/EVET - Hypraxis.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "03ab3e0d4ed558d3",
+    "relpath": "Supernova/Radiate/beta106ain-sunrays.milk",
+    "reason": "black"
+  },
+  {
+    "id": "3956031567ca6cc7",
+    "relpath": "Supernova/Radiate/martin - sparky caleidoscope.milk",
+    "reason": "load_failed",
+    "warnings": [
+      "std::exception"
+    ]
+  },
+  {
+    "id": "772f9abba4102c7f",
+    "relpath": "Supernova/Radiate/suksma - Zylot - Fusion (sunbirth mix) - mash0000 - if i were three terror alien entities in one, maybe --- Isosceles edit.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "52210727dd7a121f",
+    "relpath": "Waveform/Spectrum/empty flow - collab.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "3127d68a19a2a033",
+    "relpath": "Waveform/Wire Circular/fed's blur 5! massive trip mix.milk",
+    "reason": "black"
+  },
+  {
+    "id": "455d6c92194769d0",
+    "relpath": "Waveform/Wire Flat Double/Serge + cope - the drain2.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "0843e79081d488be",
+    "relpath": "Waveform/Wire Flat Double/xmuzack + mic h - strip lounge.milk",
+    "reason": "black"
+  },
+  {
+    "id": "090692b472a8ba20",
+    "relpath": "Waveform/Wire Flat/411.milk",
+    "reason": "black"
+  },
+  {
+    "id": "ed92e17ca01ff8c3",
+    "relpath": "Waveform/Wire Mirror/Mig_208.milk",
+    "reason": "black"
+  },
+  {
+    "id": "fdabcda882b756e3",
+    "relpath": "Waveform/Wire Mirror/Serge + Jc - Neon Star Formation002.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 0 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "64abfc0c664044b5",
+    "relpath": "Waveform/Wire Mirror/Vovan - Bass With Flover - smooth kaleidoscope.milk",
+    "reason": "black"
+  },
+  {
+    "id": "d2d5c5c46fe01f36",
+    "relpath": "Waveform/Wire Rising/102.milk",
+    "reason": "black"
+  },
+  {
+    "id": "98420b92826ba6ac",
+    "relpath": "Waveform/Wire Rising/141 nz.milk",
+    "reason": "black"
+  },
+  {
+    "id": "25121bcf40dec454",
+    "relpath": "Waveform/Wire Rising/141.milk",
+    "reason": "black"
+  },
+  {
+    "id": "47f4a21deb55cba7",
+    "relpath": "Waveform/Wire Rising/178.milk",
+    "reason": "black"
+  },
+  {
+    "id": "89d25bfca447762e",
+    "relpath": "Waveform/Wire Rising/19.milk",
+    "reason": "black"
+  },
+  {
+    "id": "50769fe45aacf522",
+    "relpath": "Waveform/Wire Rising/315.milk",
+    "reason": "black"
+  },
+  {
+    "id": "11f447b2d89094de",
+    "relpath": "Waveform/Wire Rising/99.milk",
+    "reason": "black"
+  },
+  {
+    "id": "4d000824c64faa28",
+    "relpath": "Waveform/Wire Rising/fed's spectro 2.milk",
+    "reason": "black"
+  },
+  {
+    "id": "9d6933973c0022a8",
+    "relpath": "Waveform/Wire Spirograph/Zylot - True Visionary (Blossom Mix).milk",
+    "reason": "black"
+  },
+  {
+    "id": "73bd239f2f9a274c",
+    "relpath": "Waveform/Wire Spirograph/craving 'spinach man' action figures suppositoric nutrition - k spiro resonance fact.milk",
+    "reason": "black"
+  },
+  {
+    "id": "7c084a19fcda9f0a",
+    "relpath": "Waveform/Wire Tangle/EVET - 3D Neutrinos.milk",
+    "reason": "black"
+  },
+  {
+    "id": "ba62f3b0f55563d4",
+    "relpath": "Waveform/Wire Tangle/Jc - Who is the Knife.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  },
+  {
+    "id": "f6a05df43846faae",
+    "relpath": "Waveform/Wire Tangle/Tripgnosis - Negative Photon Burn.milk",
+    "reason": "black"
+  },
+  {
+    "id": "b22f4b8ddfcec88a",
+    "relpath": "Waveform/Wire Tangle/craving 'spinach man' action figures suppositoric nutrition - unholy tangle of cultural entropy.milk",
+    "reason": "black"
+  },
+  {
+    "id": "5a4cc7f47860b7fd",
+    "relpath": "Waveform/Wire Tangle/suksma - bleuneycombinatoriccitensor.milk",
+    "reason": "black",
+    "warnings": [
+      "UNSUPPORTED (log once): POSSIBLE ISSUE: unit 1 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable"
+    ]
+  }
+]
