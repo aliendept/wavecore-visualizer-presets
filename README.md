@@ -15,7 +15,8 @@ repository at the tag `v1` and downloads single presets or whole categories on d
 - **Textures:** the [MilkDrop texture pack](https://github.com/projectM-visualizer/presets-milkdrop-texture-pack)
   (commit `b6e461010ffbb78939d5b3c2248bb98af77411c3`), only the files the presets here reference.
 - **Renderer:** [projectM](https://github.com/projectM-visualizer/projectm) v4.1.8, licensed under the
-  GNU Lesser General Public License 2.1. The previews are real projectM renders.
+  GNU Lesser General Public License 2.1. The previews are real projectM renders. Wavecore uses a lightly patched
+  build for iOS; the patch, the build script and rebuild instructions are in [`projectm-ios/`](projectm-ios/).
 
 Presets that failed to load or rendered black, white or empty are left out (`previews/excluded.json`).
 
@@ -43,6 +44,7 @@ next tag.
 | `packs/<Category>.zip` | a whole category: `presets/...` and the `textures/...` it needs. A category over 50 MB is split into `packs/<Category>.partN.zip`, each a complete zip |
 | `manifest.json` | the catalog |
 | `PINNED.md`, `tools/preview-renderer/` | input versions and the preview renderer |
+| `projectm-ios/` | the projectM modification used by Wavecore on iOS (LGPL 2.1) |
 
 Preset id: relpath = path of the `.milk` file relative to the pack root, forward slashes, Unicode NFC;
 id = first 16 lowercase hex characters of the SHA-1 of the UTF-8 relpath.
